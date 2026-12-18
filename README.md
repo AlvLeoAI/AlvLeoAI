@@ -18,6 +18,10 @@ Two patients can ask for the same slot at the same time. The model proposes opti
 
 A trading agent on Hedera Testnet with a limited balance. Larger trades require a second key to release funds from a separate treasury account. The approval boundary is enforced on-chain.
 
+### [Agentic Policy Gateway](https://github.com/AlvLeoAI/Agentic-Policy-Gateway)
+
+Two agents each request a 60% refund on the same payment. In this [reference design](https://github.com/AlvLeoAI/Agentic-Policy-Gateway/blob/main/SYSTEM_DESIGN.md), the model extracts the refund details. Deterministic rules decide whether to approve, decline, or refer each request for review. If the first refund is approved, the gateway reserves that amount, leaving only 40% available for the second.
+
 ## More work
 
 | Project | Design decision |
