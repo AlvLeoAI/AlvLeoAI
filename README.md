@@ -16,7 +16,7 @@ Two patients can ask for the same slot at the same time. The model proposes opti
 
 ### [SentinelDesk](https://github.com/AlvLeoAI/sentinel-desk)
 
-A trading agent on Hedera Testnet with a limited balance. Larger trades require a second key to release funds from a separate treasury account. The approval boundary is enforced on-chain.
+What if the price changes while a trade is waiting for human approval? The model proposes a trade, and backend rules decide whether it needs review. When the reviewer signs off, SentinelDesk checks the latest price and spending limits again before releasing funds.
 
 ### [Agentic Policy Gateway](https://github.com/AlvLeoAI/Agentic-Policy-Gateway)
 
